@@ -71,7 +71,7 @@ const RouterLink = (url) => {
 
 const loogut = () => {
   localStorage.removeItem('token')
-  router.push('/login')
+  router.push('/home')
 }
 
 const bar = ref(false)
